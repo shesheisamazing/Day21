@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Loops in Javascript</title>
+    </head>
+    <body>
+        <h1>Loops in Javascript</h1>
+        <p id="demo"></p>
+        <script>
+            var fruits=["cherry","peach","grapefruit","strawberry","raspberry","blackberry"]
+            var text=""
+            var i
+            for(i=0;i<fruits.length;i++){
+                text=text+fruits[i]+"<br>"
+            }
+            document.getElementById("demo").innerHTML=text
+        </script>
+    </body>
+</html>
